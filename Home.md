@@ -6,3 +6,5 @@ Wiki'en bliver løbende opdateret med:
 - **Logbog** – Daglige noter, udfordringer og løsninger.
 
 ---
+
+Vh. Mark & Nick
