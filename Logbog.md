@@ -1,5 +1,3 @@
-# Logbog
-
 ### Dag 1 (d. 20-05-2025)
 Her til morgen blev vi kastet ud i opgaven, fik udstyret i hænderne og gik straks i gang. Vi byggede fire separate kredsløb på breadboardet – ét for hver knap og én LED-farve – som alle er koblet til ESP32’ens digitale porte.
 
