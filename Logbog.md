@@ -10,4 +10,6 @@ Efter at vi havde sat deepsleep op i esp32 og fik den til at sende beskeder ud i
 
 
 ### Dag 3 (22-05-2025)
-Vi fandt ud af den måde at vi havde sat det op gjorde at når en knap var i normal position var den high of nå man trykkede den ned så gik den i low mode. Vi prøvede at ændre på vores breadboard setup og efter et
+Vi fandt ud af den måde at vi havde sat det op gjorde at når en knap var i normal position var den high of nå man trykkede den ned så gik den i low mode. Vi prøvede at ændre på vores breadboard setup og efter et par forsøg fik vi det til at fungere.
+
+Vi forsættede med at få mqtt til at køre, efter noget arbejde fik vi det til at fungere r og sende en package med svar på feedbacken og timestampen(tid og dato)
