@@ -1,4 +1,4 @@
-### Dag 1 (d. 20-05-2025)
+### Dag 1 (20-05-2025)
 Her til morgen blev vi kastet ud i opgaven, fik udstyret i hænderne og gik straks i gang. Vi byggede fire separate kredsløb på breadboardet – ét for hver knap og én for hver LED-farve – som alle er koblet til ESP32’ens digitale porte.
 
 Undervejs stødte vi på et bump: Vores første kode fik pludselig alle lamper til at lyse på én gang, blot ved tryk på en enkelt knap. Efter en omgang grundig fejlsøgning – fra dobbelttjek af ledningsføringen på breadboardet til finjustering af debounce-logikken – lykkedes det os endelig at få hver knap til kun at tænde sin egen LED. Nu kører systemet stabilt, og vi er klar til næste skridt!
